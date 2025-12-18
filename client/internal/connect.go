@@ -436,6 +436,11 @@ func (c *ConnectClient) SetLogLevel(level log.Level) {
 	}
 }
 
+// StatusRecorder returns the status recorder
+func (c *ConnectClient) StatusRecorder() *peer.Status {
+	return c.statusRecorder
+}
+
 // Status returns the current client status
 func (c *ConnectClient) Status() StatusType {
 	if c == nil {
